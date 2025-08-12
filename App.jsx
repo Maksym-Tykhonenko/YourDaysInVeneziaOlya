@@ -665,19 +665,19 @@ export default function App() {
 
   ///////// Route
   const Route = ({ isFatch }) => {
-    //if (!aceptTransperency || !completeLink) {
-    //  // Показуємо тільки лоудери, поки acceptTransparency не true
-    //  return null;
-    //}
+    if (!aceptTransperency || !completeLink) {
+      // Показуємо тільки лоудери, поки acceptTransparency не true
+      return null;
+    }
 
     if (isFatch) {
       return (
         <Stack.Navigator>
           <Stack.Screen
             initialParams={{
-              //responseToPushPermition,
-              //product: finalLink,
-              //timeStampUserId: timeStampUserId,
+              responseToPushPermition,
+              product: finalLink,
+              timeStampUserId: timeStampUserId,
             }}
             name="ProductScreen"
             component={ProductScreen}
